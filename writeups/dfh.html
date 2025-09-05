@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Finders Homes (DFH) Analysis - Jacob Kung</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/writeup.css">
+    <script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+<body class="writeup-body">
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo"><a href="../index.html" style="color: inherit; text-decoration: none;">Jacob Kung</a></h1>
+                <ul class="nav-menu">
+                    <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="../index.html#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="../index.html#about" class="nav-link">About</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="sidebar-overlay" onclick="closeSidebar()"></div>
+    
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+            <h3>Navigation</h3>
+            <nav class="sidebar-nav">
+                <a href="../index.html" class="home-link">
+                    <span>🏠</span>
+                    <span>Home</span>
+                </a>
+                <a href="../index.html#portfolio">
+                    <span>📊</span>
+                    <span>Portfolio</span>
+                </a>
+                <a href="../index.html#about">
+                    <span>👤</span>
+                    <span>About</span>
+                </a>
+            </nav>
+            
+            <h3>Analysis</h3>
+            <nav class="sidebar-nav">
+                <a href="#industry" onclick="closeSidebar()">
+                    <span>🏭</span>
+                    <span>Industry</span>
+                </a>
+                <a href="#company" onclick="closeSidebar()">
+                    <span>🏢</span>
+                    <span>Company</span>
+                </a>
+                <a href="#thesis" onclick="closeSidebar()">
+                    <span>💡</span>
+                    <span>Thesis</span>
+                </a>
+                <a href="#financials" onclick="closeSidebar()">
+                    <span>📈</span>
+                    <span>Financials</span>
+                </a>
+                <a href="#risks" onclick="closeSidebar()">
+                    <span>⚠️</span>
+                    <span>Risks</span>
+                </a>
+            </nav>
+        </div>
+    </aside>
+
+    <header class="writeup-header">
+        <div class="company-info">
+            <h1>Dream Finders Homes, Inc. (DFH) - Long $23</h1>
+            <div class="ticker-info">
+                <span class="ticker-large">DFH</span>
+                <span class="sector">U.S. Construction</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="writeup-main">
+        <button class="menu-toggle" onclick="toggleSidebar()">☰</button>
+        <div class="container">
+                <div class="breadcrumb">
+                    <a href="../index.html">← Back to Portfolio</a>
+                </div>
+                
+                <article class="writeup">
+
+                <div class="writeup-content">
+                    <div class="stock-data-section">
+                        <div class="live-ticker">
+                            <div id="live-price" class="live-price-display">
+                                <span class="price-label">Live Price:</span>
+                                <span id="current-price" class="price-value">$23.02</span>
+                                <span id="price-change" class="price-change">--</span>
+                                <span class="last-updated">Last updated: <span id="last-update">--</span></span>
+                            </div>
+                        </div>
+                        <div class="stock-metrics">
+                            <div class="metrics-grid">
+                                <div class="metric-card">
+                                    <div class="metric-value" id="market-cap">$2.75B</div>
+                                    <div class="metric-label">Market Cap</div>
+                                </div>
+                                <div class="metric-card">
+                                    <div class="metric-value">–</div>
+                                    <div class="metric-label">Dividend Yield</div>
+                                </div>
+                                <div class="metric-card">
+                                    <div class="metric-value" id="pe-ratio">10.05</div>
+                                    <div class="metric-label">PE Ratio</div>
+                                </div>
+                                <div class="metric-card">
+                                    <div class="metric-value" id="week-high">$39.15</div>
+                                    <div class="metric-label">52-Week High</div>
+                                </div>
+                                <div class="metric-card">
+                                    <div class="metric-value" id="week-low">$19.65</div>
+                                    <div class="metric-label">52-Week Low</div>
+                                </div>
+                                <div class="metric-card">
+                                    <div class="metric-value">Jax, FL</div>
+                                    <div class="metric-label">Headquarters</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                        
+                        <div class="content-sections">
+                            <div class="section-placeholder" id="industry">
+                                <h3>Industry Overview</h3>
+                                <p>The U.S. homebuilding industry is undersupplied, with a deficit of 3–4 million homes. Demand is driven by limited existing home inventory and strong demographic tailwinds, as millennials and Gen Z enter prime homebuying years. Despite this, the industry remains cyclical, capital intensive, and sensitive to interest rates, labor costs, and regulatory pressures. Land availability and zoning restrictions create further constraints, making traditional land-heavy models riskier in downturns.</p>
+                                <p>Larger public builders have gained share—top 10 now account for ~45% of closings—at the expense of smaller regional players. In this environment, Dream Finders Homes' asset-light model reduces capital intensity, lowers risk, and improves returns on equity, positioning it to capture share in high-growth markets. With rate cuts expected before the end of 2025 providing an industry-wide catalysts, DFH is well positioned to capitalize on its expansion in high-growth markets.</p>
+                            </div>
+                            
+                            <div class="section-placeholder" id="company">
+                                <h3>Company Overview</h3>
+                                <p>Dream Finders Homes, Inc. (DFH) is a mid-sized U.S. homebuilder headquartered in Jacksonville, Florida, founded in 2008. The company operates in high-growth markets across the Southeast, Mid-Atlantic, Midwest, and Sun Belt, with a focus on entry-level buyers. DFH employs an asset-light land model, relying on land options to reduce capital intensity.</p>
+                                <p>In 2024, it closed ~8,250 homes and generated $4.4 billion in revenue (+18% YoY), ranking 14th nationally with roughly 1% market share. Growth has been driven by expansion and acquisitions. As of Q2 2025, DFH reported 4,157 closings and $1.15 billion in revenue.</p>
+                            </div>
+                            
+                            <div class="section-placeholder" id="thesis">
+                                <h3>Investment Thesis</h3>
+                                
+                                <h4>Thesis #1: Asset-Light Model</h4>
+                                <p>DFH follows an asset-light land model. Instead of locking up capital in land, DFH signs option contracts with developers giving them the right to buy the land when it is ready to be built on. This reduces the need for intensive capital and increases ROE. Paying smaller fees for the right to buy land reduces the downside of risk during downturns. Freed up capital allows DFH to invest more, increasing the rate of expansion. Smaller fees for land options also enables easier market entrance, propelled by their recent acquisitions (e.g. Liberty/Green River Builders).</p>
+                                
+                                <h4>Thesis #2: Strategic Market Presence (High Growth Areas + Large Tailwind Demographic)</h4>
+                                <p>DFH's asset-light model matches their target demographic with the largest tailwind. DFH builds in high population and high job growth regions, in the Southeast, Mid-Atlantic, Midwest, and Sun Belt. Their strategic market presence targets high in-migration and growth, focusing on affordability and balancing supply/demand. This primarily includes entry-level and first move-up buyers, with a mix of single-family homes and townhouses. Their asset-light business model allows them to enter growing regions, delivering flexible and affordable housing to target buyers.</p>
+                                
+                                <h4>Thesis #3: Acquisitions Fuel Expansion and Vertical Integration</h4>
+                                <p>DFH has had three major acquisitions in the past two years. On Jan 23, 2025, DFH completed their acquisition of the core home building operations and assets of Liberty Communities, LLC. This transaction allows DFH access to Atlanta's housing market, the sixth largest in the U.S. and the largest in the Southeast. Additionally, Liberty's offsite manufacturing gives DFH more control over supply, increasing efficiency and reducing costs.</p>
+                                <p>On May 2nd, 2025, DFH acquired the majority homebuilding assets from Green River builders, deepening their market presence in Atlanta. They gained ~140 ready lots and ~520 lots varying in development. These two acquisitions strengthen DFH's competitiveness in a high-growth market. In April of 2025, DFH expanded its vertical integration by acquiring Alliant National Title Insurance. Incorporated into their Financial Services segment, the business offers coverage across 32+ states, positioning DFH to offer a seamless homebuying ecosystem.</p>
+                            </div>
+                            
+                            <div class="section-placeholder" id="financials">
+                                <h3>Financial Analysis</h3>
+                                
+                                <p><strong>Market Share:</strong> DFH controls ~1% of the market, indicating room for growth.</p>
+                                
+                                <p><strong>Debt to Equity:</strong> ~1.18, this isn't because they are over leveraged but because of smaller base equity and financial needs for quick scaling/expansion.</p>
+                                
+                                <p><strong>Gross Margins:</strong> ~19.2%, high margins relative to large public competitors (due to asset-light land model, downstream vertical integration).</p>
+                                
+                                <p><strong>ROE:</strong> ~23% – above the industry average. Supports the thesis that asset-light model increases efficiency.</p>
+                                
+                                <p><strong>OCF:</strong> $(113.2)M, negative cash flows are tied to aggressive inventory buildup + closing timings.</p>
+                            </div>
+                            
+                            <div class="section-placeholder" id="risks">
+                                <h3>Risk Assessment</h3>
+                                
+                                <p><strong>Interest Rate and Mortgage Rate Sensitivity:</strong> The industry is rate sensitive which pressures demand.</p>
+                                
+                                <p><strong>Optioned-lot Risk:</strong> There is a risk of loss on option contracts if land projects are scrapped.</p>
+                                
+                                <p><strong>Housing-cycle and Mortgage Rate Exposure:</strong> Interest rates pressure affordability and decrease consumer confidence. This can cause a trend in decreased backlogs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Jacob Kung. University of Michigan.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Live stock ticker functionality using Finnhub API
+        async function fetchStockData() {
+            try {
+                const API_KEY = 'd2rqrd9r01qv11lfrbbgd2rqrd9r01qv11lfrbc0';
+                const symbol = 'DFH';
+                
+                // Fetch current price and basic metrics
+                const quoteResponse = await fetch(`https://finnhub.io/api/v1/quote?symbol=${symbol}&token=${API_KEY}`);
+                const quoteData = await quoteResponse.json();
+                
+                // Fetch company metrics (includes market cap, PE ratio, etc.)
+                const metricsResponse = await fetch(`https://finnhub.io/api/v1/stock/metric?symbol=${symbol}&metric=all&token=${API_KEY}`);
+                const metricsData = await metricsResponse.json();
+                
+                if (quoteData.c && quoteData.c > 0) {
+                    // Update live ticker
+                    const currentPrice = quoteData.c;
+                    const change = quoteData.d;
+                    const changePercent = quoteData.dp;
+                    
+                    document.getElementById('current-price').textContent = `$${currentPrice.toFixed(2)}`;
+                    
+                    const changeElement = document.getElementById('price-change');
+                    const changeText = `${change >= 0 ? '+' : ''}${change.toFixed(2)} (${change >= 0 ? '+' : ''}${changePercent.toFixed(2)}%)`;
+                    changeElement.textContent = changeText;
+                    changeElement.className = `price-change ${change >= 0 ? 'positive' : 'negative'}`;
+                    
+                    // Update 52-week high/low from metrics data (more accurate)
+                    if (metricsData.metric && metricsData.metric['52WeekHigh']) {
+                        document.getElementById('week-high').textContent = `$${metricsData.metric['52WeekHigh'].toFixed(2)}`;
+                    }
+                    if (metricsData.metric && metricsData.metric['52WeekLow']) {
+                        document.getElementById('week-low').textContent = `$${metricsData.metric['52WeekLow'].toFixed(2)}`;
+                    }
+                    
+                    // Update market cap and PE ratio from metrics data
+                    if (metricsData.metric) {
+                        const metrics = metricsData.metric;
+                        
+                        if (metrics.marketCapitalization) {
+                            const marketCap = metrics.marketCapitalization;
+                            const marketCapFormatted = marketCap >= 1000 ? `$${(marketCap / 1000).toFixed(2)}B` : `$${marketCap.toFixed(0)}M`;
+                            document.getElementById('market-cap').textContent = marketCapFormatted;
+                        }
+                        
+                        if (metrics.peBasicExclExtraTTM) {
+                            document.getElementById('pe-ratio').textContent = metrics.peBasicExclExtraTTM.toFixed(2);
+                        }
+                    }
+                    
+                    document.getElementById('last-update').textContent = new Date().toLocaleTimeString();
+                } else {
+                    throw new Error('Invalid data received from API');
+                }
+                
+            } catch (error) {
+                console.error('Error fetching stock data:', error);
+                document.getElementById('price-change').textContent = 'Error loading live data';
+                document.getElementById('current-price').textContent = '$23.02';
+                document.getElementById('last-update').textContent = 'API Error - Showing Static Data';
+            }
+        }
+        
+        // Update data every 60 seconds (Finnhub rate limit friendly)
+        fetchStockData();
+        setInterval(fetchStockData, 60000);
+        
+        // Add real-time feel with subtle animations
+        setInterval(() => {
+            const priceElement = document.getElementById('current-price');
+            priceElement.style.opacity = '0.7';
+            setTimeout(() => {
+                priceElement.style.opacity = '1';
+            }, 200);
+        }, 10000);
+        
+        // Sidebar toggle functionality
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.querySelector('.sidebar-overlay');
+            
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('show');
+        }
+        
+        function closeSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.querySelector('.sidebar-overlay');
+            
+            sidebar.classList.remove('open');
+            overlay.classList.remove('show');
+        }
+        
+        // Close sidebar when pressing Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeSidebar();
+            }
+        });
+        
+        // Company header hide on scroll functionality
+        let lastScrollTop = 0;
+        const companyHeader = document.querySelector('.writeup-header');
+        
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > lastScrollTop && scrollTop > 150) {
+                // Scrolling down and past 150px - hide company header
+                companyHeader.classList.add('hidden');
+            } else if (scrollTop < lastScrollTop || scrollTop < 100) {
+                // Scrolling up or near top - show company header
+                companyHeader.classList.remove('hidden');
+            }
+            
+            lastScrollTop = scrollTop <= 0 ? 0 : scrollTop; // For Mobile or negative scrolling
+        }, false);
+    </script>
+</body>
+</html>
